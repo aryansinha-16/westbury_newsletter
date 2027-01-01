@@ -4,3 +4,5 @@ __pycache__/
 .venv/
 *.egg-info/
 .idea/
+edition_*.json
+edition_*.html
